@@ -4,7 +4,23 @@ Agentic instructions for configuring an [OpenCode](https://opencode.ai) developm
 
 **Target platform:** macOS (arm64) with Homebrew and Go installed.
 
-## Instructions for AI Agents
+## Quick Install
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/SubChord/opencode-setup/main/install.sh | bash
+```
+
+Or clone and run locally:
+
+```bash
+git clone https://github.com/SubChord/opencode-setup.git
+cd opencode-setup
+./install.sh
+```
+
+The script is idempotent — safe to re-run at any time.
+
+## Step-by-Step Instructions for AI Agents
 
 Follow these steps sequentially. Each step is idempotent.
 
